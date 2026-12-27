@@ -1,11 +1,11 @@
-title: Bolshevik Soviet Decisions
+title: Soviet Decisions
 is-pinned-card: true
 tags: advisor
 card-image: img/soviet_1.jpg
 on-arrival: last_party_action = 1
 new-page: true 
 
-= Bolshevik Soviet Decisions
+= Soviet Decisions
 Rather than relying on random cards, we can instead choose directly which actions we want to take.
 
 - #soviet
