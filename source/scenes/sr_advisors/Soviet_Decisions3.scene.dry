@@ -8,7 +8,7 @@ new-page: true
 = Soviet Decisions
 Rather than relying on random cards, we can instead choose directly which actions we want to take.
 
-- #petrograd_soviet
+- #soviet
 - @back: Return to main
 
 @back
