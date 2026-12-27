@@ -2,6 +2,7 @@ title: Cabinet
 is-pinned-card: true
 tags: advisor
 card-image: img/prov_gov_1.jpg
+view-if: player_party = "sr"
 on-arrival: last_party_action = 1
 new-page: true 
 

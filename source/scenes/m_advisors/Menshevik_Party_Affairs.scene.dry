@@ -2,6 +2,7 @@ title: Party Affairs
 is-pinned-card: true
 tags: advisor
 card-image: img/iskra.jpg
+view-if: player_party = "m"
 on-arrival: last_party_action = 1
 new-page: true 
 

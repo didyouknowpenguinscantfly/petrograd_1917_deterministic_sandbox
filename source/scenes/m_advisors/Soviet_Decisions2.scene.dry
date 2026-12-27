@@ -2,6 +2,7 @@ title: Soviet Decisions
 is-pinned-card: true
 tags: advisor
 card-image: img/soviet_1.jpg
+view-if: player_party = "m"
 on-arrival: last_party_action = 1
 new-page: true 
 
